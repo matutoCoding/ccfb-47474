@@ -1,0 +1,19 @@
+{
+  "name": "shrimp-do-sim",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --port 4173",
+    "selftest": "esbuild scripts/selftest.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/selftest.mjs && node node_modules/.cache/selftest.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.54",
+    "puppeteer-core": "^23.11.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
